@@ -71,7 +71,9 @@ jobs:
 
       - name: Generate extension repo
         run: |
-          pip install --quiet protobuf
+          python3 -m venv "$RUNNER_TEMP/extension-index-env"
+          source "$RUNNER_TEMP/extension-index-env/bin/activate"
+          python -m pip install --quiet protobuf==7.35.1
           python scripts/make-repo.py
           cp README.md repo/README.md 2>/dev/null || true
 
