@@ -19,7 +19,7 @@ concurrency:
 env:
   # Fork that holds the patched sources, and the branch to build from.
   SOURCE_REPO: ultimeus/extensions-source
-  SOURCE_REF: deploy
+  SOURCE_REF: scanmanga-1.6
 
 jobs:
   build:
